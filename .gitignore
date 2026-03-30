@@ -1,0 +1,24 @@
+# Compiled output
+out/
+*.class
+
+# JAR artifacts
+*.jar
+!lib/*.jar
+
+# High scores (user data – don't commit)
+data/highscores.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

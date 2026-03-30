@@ -1,0 +1,140 @@
+[
+  {
+    "text": "Which keyword is used to prevent a variable from being modified in Java?",
+    "options": ["static", "final", "const", "immutable"],
+    "correctIndex": 1,
+    "category": "Java"
+  },
+  {
+    "text": "What is the default value of an uninitialized int field in a Java class?",
+    "options": ["null", "undefined", "0", "-1"],
+    "correctIndex": 2,
+    "category": "Java"
+  },
+  {
+    "text": "Which Java collection maintains insertion order and allows duplicate elements?",
+    "options": ["HashSet", "TreeSet", "ArrayList", "HashMap"],
+    "correctIndex": 2,
+    "category": "Java"
+  },
+  {
+    "text": "What does the 'synchronized' keyword ensure in Java multi-threading?",
+    "options": [
+      "The method runs on the main thread",
+      "Only one thread executes the method or block at a time",
+      "The method is executed asynchronously",
+      "Variables are shared between threads automatically"
+    ],
+    "correctIndex": 1,
+    "category": "Java"
+  },
+  {
+    "text": "What does JVM stand for?",
+    "options": [
+      "Java Virtual Machine",
+      "Java Verified Module",
+      "Java Value Manager",
+      "Just-in-time Verifier Module"
+    ],
+    "correctIndex": 0,
+    "category": "Java"
+  },
+  {
+    "text": "Which OOP principle hides internal implementation details and exposes only what is necessary?",
+    "options": ["Inheritance", "Polymorphism", "Encapsulation", "Abstraction"],
+    "correctIndex": 2,
+    "category": "OOP"
+  },
+  {
+    "text": "Which design pattern ensures that only one instance of a class is created throughout the application?",
+    "options": ["Factory", "Observer", "Singleton", "Decorator"],
+    "correctIndex": 2,
+    "category": "Design Patterns"
+  },
+  {
+    "text": "What is the Big-O time complexity of binary search on a sorted array?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+    "correctIndex": 2,
+    "category": "Data Structures"
+  },
+  {
+    "text": "Which data structure follows the LIFO (Last In, First Out) principle?",
+    "options": ["Queue", "Stack", "Deque", "Heap"],
+    "correctIndex": 1,
+    "category": "Data Structures"
+  },
+  {
+    "text": "In Java, which method of the Collections class randomises the order of a List?",
+    "options": ["Collections.sort()", "Collections.reverse()", "Collections.shuffle()", "Collections.rotate()"],
+    "correctIndex": 2,
+    "category": "Java"
+  },
+  {
+    "text": "What does SQL stand for?",
+    "options": [
+      "Structured Query Language",
+      "Standard Query Logic",
+      "Simple Question Language",
+      "Sequential Queue List"
+    ],
+    "correctIndex": 0,
+    "category": "Databases"
+  },
+  {
+    "text": "Which HTTP status code indicates a successful response?",
+    "options": ["404", "500", "200", "301"],
+    "correctIndex": 2,
+    "category": "Networking"
+  },
+  {
+    "text": "What is the result of the expression 17 % 5 in Java?",
+    "options": ["3", "2", "1", "0"],
+    "correctIndex": 1,
+    "category": "Java"
+  },
+  {
+    "text": "Which Swing layout manager arranges components in equal-sized cells in a grid?",
+    "options": ["FlowLayout", "BorderLayout", "GridLayout", "BoxLayout"],
+    "correctIndex": 2,
+    "category": "Swing"
+  },
+  {
+    "text": "What is an abstract class in Java?",
+    "options": [
+      "A class with only static methods",
+      "A class that cannot be instantiated and may declare abstract methods",
+      "A class with no constructor",
+      "A final class that cannot be extended"
+    ],
+    "correctIndex": 1,
+    "category": "Java"
+  },
+  {
+    "text": "Which access modifier restricts visibility to only the declaring class?",
+    "options": ["public", "protected", "package-private", "private"],
+    "correctIndex": 3,
+    "category": "Java"
+  },
+  {
+    "text": "What is the purpose of the 'interface' keyword in Java?",
+    "options": [
+      "To create an object directly",
+      "To define a contract of methods that implementing classes must provide",
+      "To declare a concrete helper class",
+      "To restrict inheritance to one level"
+    ],
+    "correctIndex": 1,
+    "category": "OOP"
+  },
+  {
+    "text": "Which exception is thrown when you try to access an index outside the bounds of an array?",
+    "options": [
+      "NullPointerException",
+      "ClassCastException",
+      "ArrayIndexOutOfBoundsException",
+      "IllegalArgumentException"
+    ],
+    "correctIndex": 2,
+    "category": "Java"
+  }
+]
